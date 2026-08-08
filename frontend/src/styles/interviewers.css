@@ -1,0 +1,25 @@
+.interviewer-form {
+ background: white;
+ border: 1px solid #e2e8f0;
+ border-radius: 12px;
+ padding: 24px;
+ margin-bottom: 24px;
+}
+
+.availability {
+ display: inline-block;
+ padding: 5px 9px;
+ border-radius: 999px;
+ font-size: 12px;
+ font-weight: 600;
+}
+
+.available {
+ background: #dcfce7;
+ color: #166534;
+}
+
+.unavailable {
+ background: #fee2e2;
+ color: #991b1b;
+}

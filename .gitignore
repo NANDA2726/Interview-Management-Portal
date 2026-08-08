@@ -1,0 +1,71 @@
+# =========================
+# Java / Maven
+# =========================
+
+HELP.md
+target/
+*.class
+
+# =========================
+# Spring Tool Suite
+# =========================
+
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# =========================
+# IntelliJ IDEA
+# =========================
+
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# =========================
+# NetBeans
+# =========================
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+# =========================
+# VS Code
+# =========================
+
+.vscode/
+
+# =========================
+# React / Node
+# =========================
+
+frontend/node_modules/
+frontend/dist/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment / Secrets
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# Operating System
+# =========================
+
+.DS_Store
+Thumbs.db
